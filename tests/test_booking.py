@@ -1,6 +1,6 @@
 import pytest
 
-
+@pytest.mark.smoke
 @pytest.mark.parametrize("firstname, totalprice", [
     ("John", 150),
     ("Alice", 200),
