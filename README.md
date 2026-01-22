@@ -1,4 +1,4 @@
-# API Automation – Pytest Assessment
+# API Automation
 
 ## Tech Stack
 
